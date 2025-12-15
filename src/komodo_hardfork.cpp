@@ -22,6 +22,12 @@ const int32_t nS8HardforkHeight = 4125988;  // dPoW Season 8, Fri Oct 4 2024 (es
 
 const int32_t nKIP0003Activation = nS8HardforkHeight;
 
+const int32_t nSunsettingHeight = 5247009; // TODO fix (now approx Dec 01 2026)
+const uint32_t nSunsettingTimestamp = 1796103821; // TODO fix, now Dec 01 2026
+
+const int32_t nSyncChkPointHeight = nSunsettingHeight; // TODO fix
+const uint32_t nSyncChkPointTimestamp = nSunsettingTimestamp; // TODO fix
+
 // Era array of pubkeys. Add extra seasons to bottom as requried, after adding appropriate info above. 
 const char *notaries_elected[NUM_KMD_SEASONS][NUM_KMD_NOTARIES][2] =
 {
